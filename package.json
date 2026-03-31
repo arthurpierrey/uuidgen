@@ -1,0 +1,9 @@
+{
+  "name": "uuidgen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free online UUID v1 & v4 generator — 100% client-side",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
